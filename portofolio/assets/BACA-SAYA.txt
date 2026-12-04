@@ -1,0 +1,5 @@
+Taruh file aset di sini:
+- foto-profil.jpg (rasio 4:5)
+- cv.pdf
+- proyek-1.jpg dst (opsional)
+- testimoni-1.jpg dst (opsional)
